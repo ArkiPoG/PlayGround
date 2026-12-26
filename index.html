@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dolinna — Mała Dolina</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game">
+    <canvas id="world" aria-label="Mapa gry"></canvas>
+
+    <div id="topbar">
+      <div class="brand"><span class="leaf">♣</span><div><b>DOLINNA</b><small id="season">WIOSNA · DZIEŃ 1</small></div></div>
+      <div class="top-actions">
+        <div class="stat"><span>☀</span><b id="time">06:30</b></div>
+        <div class="stat coin"><span>●</span><b id="gold">120</b></div>
+        <button id="soundBtn" title="Dźwięk">♪</button>
+        <button id="pauseBtn" title="Menu">Ⅱ</button>
+      </div>
+    </div>
+
+    <aside id="quest">
+      <div class="panel-title"><span>NAJBLIŻSZE WYZWANIA</span><button id="questClose">−</button></div>
+      <div id="questList"></div>
+    </aside>
+
+    <section id="dialogue" class="hidden">
+      <div class="portrait" id="portrait">M</div>
+      <div class="dialogue-content"><b id="speaker">Marta</b><p id="dialogueText"></p><small>SPACJA — DALEJ</small></div>
+    </section>
+
+    <section id="shop" class="hidden">
+      <div class="shop-head"><div><small>STRAGAN</small><h2>Dobrowolny Sklep</h2></div><button class="close">×</button></div>
+      <div class="shop-grid" id="shopGrid"></div>
+    </section>
+
+    <nav id="toolbar"></nav>
+
+    <div id="hint"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
